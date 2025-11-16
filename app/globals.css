@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-color: #a91d1d;
+  --secondary-color: #f6e4e4;
+  /* --primary-color: #9a090e; #eedede */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-size: 15px;
+  font-weight: 400;
+  color: rgb(var(--foreground-rgb));
+}
+
+.bg-primary {
+  background-color: var(--primary-color);
+}
+
+.bg-secondary {
+  background-color: var(--secondary-color);
+}
+
+.text-primary {
+  color: var(--primary-color);
+}
+
+.text-secondary {
+  color: var(--secondary-color);
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@font-face {
+  font-family: "Beauty";
+  src: url("/fonts/AbsoluteBeautyScriptBold.otf") format("otf");
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+
+
+
